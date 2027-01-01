@@ -11,6 +11,7 @@ if (-not (Test-Path $gh)) { $gh = "gh" }
 
 $sourceRoot = "$env:USERPROFILE\.gemini\config\plugins\my-stock-picker"
 $files = @(
+    "LICENSE",
     ".gitignore",
     "plugin.json",
     "README.md",
@@ -18,6 +19,7 @@ $files = @(
     "skills/my-stock-picker/SKILL.md",
     "install.bat",
     "install.sh",
+    "install-online.sh",
     "update.bat",
     "push.bat",
     "sync-from-github.ps1",
